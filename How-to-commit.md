@@ -1,8 +1,11 @@
 ## VERBOS
 
 ADD - añadir algo nuevo.
+
 UPDATE - actualizar archivo, funcionalidad o trozo de código.
+
 DELETE - eliminar archivo, funcionalidad o trozo de código.
+
 FIX - arreglo de bugs.
 
 ## COMMIT EXAMPLE
