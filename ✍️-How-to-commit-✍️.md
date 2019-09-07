@@ -16,3 +16,8 @@ _Si además, el commit sirve para cerrar una issue, debemos añadirle cualquier 
 
 Ejemplo: ADD route login close #2
 
+## BRANCH NAMING
+
+El modelo de naming que usaremos a la hora de trabajar en cada feature será: nombre-de-la-feature-#issue
+
+Ejemplo: git checkout -b feature/express-generator-#2
